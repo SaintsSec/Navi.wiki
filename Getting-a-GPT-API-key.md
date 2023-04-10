@@ -1,4 +1,3 @@
-# Before you begin you will need a GPT API key here is how
 ### The Long way: 
 1. Head over to [OpenAI Platform](https://platform.openai.com/signup)  
 2. Signup or login
