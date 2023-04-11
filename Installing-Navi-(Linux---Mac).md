@@ -33,7 +33,8 @@ Assuming there are no errors being thrown at this point you have successfully se
 Aliasing is pretty simple all in all. I am going to presume that we are running bash on Linux and Mac if not you likely know how to do this already anyway and don't actually need help So if you are wearing you cool skid jacket like that just copy the alias below and plug it in where you see fit. For those of you who need help. Fear not I am here! Much love thank you all! 
 
 1. In your home folder you are looking for .bashrc open that up: `nano .bashrc`
-2. Copy the following command at the very bottom of the file: `alias navi = 'cd ~/git/Navi/NaviCode && python3 main.py'`
+2. Copy the following command at the very bottom of the file:  
+`alias navi = 'cd ~/git/Navi/NaviCode && python3 main.py'`
 3. Save the file and exit: `ctrl + o` (linux) `cmd + o` (mac) to save `ctrl + x` (linux) `cmd + x` (mac) to exit
 4. Fully exit the command line and open it back up.
 5. With all luck you should be able to type `navi` into the command line and it should run! 
