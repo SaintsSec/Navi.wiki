@@ -1,1 +1,1 @@
-### Welcome home!
+![Navi Demo](https://github.com/SSGorg/Navi/blob/main/demo/NaviDemo.gif)
