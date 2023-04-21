@@ -17,7 +17,10 @@ Here is where we get into the fun stuff assuming you followed all the instructio
 Now that you have a cloned copy of Navi
 1. List the current directory `ls`
 2. Change Directory `cd Navi`
-3. Run the installer: `python3 install.py`
+3. Run the installer: `python3 install.py`  
+This **should** install all the dependencies and take care of cleaning up the install folder  
+Which is located at: `~/.Navi`
+
 
 ## Adding your GPT API Key:
 Remember that thing we did on the previous page with the GPT API key... Yeah I'm saying it a lot. Over it. Here is where that comes to use.
