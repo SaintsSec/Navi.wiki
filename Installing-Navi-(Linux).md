@@ -19,10 +19,14 @@ Now that you have a cloned copy of Navi
 2. Change Directory `cd Navi`
 3. Run the installer: `python3 install.py`  
 This **should** install all the dependencies and take care of cleaning up the install folder  
-Which is located at: `~/.Navi`
+Which is located at: `~/.Navi`  
+
+## Navi-E1 
+**Installing Navi-E1 follows the same process but use the edge branch to clone the install directory will be `~/.Navi-E1` instead of `~/.Navi`**  
+We are presently working on phasing out Navi GPT so when it comes time for E1 to take over I will be rewriting this.  
 
 
-## Adding your GPT API Key:
+## [Navi GPT] Adding your GPT API Key:
 Remember that thing we did on the previous page with the GPT API key... Yeah I'm saying it a lot. Over it. Here is where that comes to use.
 1. Navigate to navi's main.py: `cd ~/.Navi/src/` 
 2. Open main.py in your text editor of choice: `nano main.py` (I started using nvim)
