@@ -1,4 +1,4 @@
-# Navi is and interface built over [Echo-AI](https://github.com/FoxIDK/Echo-AI)  
+# Navi is an interface for [Echo-AI](https://github.com/FoxIDK/Echo-AI)  
 **_As such the instructions for how to train and configure the model itself are the same here as there._**  
   
 ## So we have Navi... What is Echo?  
