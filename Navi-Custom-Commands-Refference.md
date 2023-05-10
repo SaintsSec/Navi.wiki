@@ -10,5 +10,12 @@ This command will reboot Navi completely so make sure you save your work. (notep
 ## /help  
 This command will bring up a help menu that basically includes this text.  
   
+## /credit  
+I like to give credit where its due not just on the repo. People who make outstanding contributions to Navi Will be given a spot in this file.  
+  
 ## /recon  
-This command will take you through the setup for doing automated recon tasks so you can go make a cup of coffee RIGHT NOW!! and come back to a text file with everything Navi finds out for you. (Time to complete may vary based on computer specs.)
+This command will take you through the setup for doing automated recon tasks so you can go make a cup of coffee RIGHT NOW!! and come back to a text file with everything Navi finds out for you. (Time to complete may vary based on computer specs, internet speed and connectivity.)  
+  
+## /macchanger  
+This one speaks for itself. Its got a mac changer allowing for random mac address changes or custom.  
+
