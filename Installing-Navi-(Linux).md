@@ -14,20 +14,30 @@ Here is where we get into the fun stuff assuming you followed all the instructio
 1. Its time to cl-cl-clo-clone: `git clone https://github.com/SSGorg/Navi.git`
 
 ## Install.py  
-Now that you have a cloned copy of Navi
+Now that you have a cloned copy of Navi  
 1. List the current directory `ls`
-2. Change Directory `cd Navi`
-3. Run the installer: `python3 install.py`  
-This **should** install all the dependencies and take care of cleaning up the install folder  
-Which is located at: `~/.Navi`  
+2. Change Directory `cd Navi`  
+2a. Fear not, the main repo only has the Echo AI Framework at this point.  
+For now we are building Navi on the edge branch: `git checkout edge`  
+now `cd ..` and then `cd Navi` back in. This refreshes the directory and you should be set! 
+3. Run the installer: `python3 install.py`    
+> Note: This **should** install all the dependencies and take care of cleaning up the install folder  
+Which is located at: `~/.Navi`    
+4. Speaking of the above mentioned director: 'cd ~/.Navi'  
+5. Now run 'python3 neuralset.py'  
+6. Once that is done: 'cd src/'   
+7. Last major step: 'python3 training.py'  
+> I usually go for between 350 epochs and 600 using the Adam framework.  
+8. Once training is complete you can either click the link at the bottom and see how the training worked.  
+Alternatively you can `ctrl+c` and continue to the next section. Its short I promise!  
+  
+## Running Navi:  
+Now that the main install is done you should be able to simply exit the terminal.  
+Open it back up and type in `navi` and if everything went well. 
 
-## Navi-E1 
-**Installing Navi-E1 follows the same process but use the edge branch to clone the install directory will be `~/.Navi-E1` instead of `~/.Navi`**  
-We are presently working on phasing out Navi GPT so when it comes time for E1 to take over I will be rewriting this.  
-
-
-## [Navi GPT] Adding your GPT API Key:
-Remember that thing we did on the previous page with the GPT API key... Yeah I'm saying it a lot. Over it. Here is where that comes to use.
+## [Navi /gpt] Adding your GPT API Key:
+Remember that thing we did on the previous page with the GPT API key... Yeah I'm saying it a lot. Over it.   
+Here is where that comes to use.
 1. Navigate to navi's main.py: `cd ~/.Navi/src/` 
 2. Open main.py in your text editor of choice: `nano main.py` (I started using nvim)
 2. Add your GPT API key to the rather **obnoxiously** pointed out line toward the top of main.py
