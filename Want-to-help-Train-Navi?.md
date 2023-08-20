@@ -1,6 +1,31 @@
 # Navi is an interface for [Echo-AI](https://github.com/FoxIDK/Echo-AI)  
 **_As such the instructions for how to train and configure the model itself are the same here as there._**  
   
+## One Important Note!!  
+When you are generating training data you will want to follow the example code below: 
+```
+{"intents": [
+    {
+        "tag": "example",
+        "patterns": [
+            "example"
+            ],
+        "responses": [
+            "example"
+        ]
+    },
+    {
+        "tag": "example2",
+        "patterns": [
+            "example2"
+            ],
+        "responses": [
+            "example2"
+        ]
+    }
+]}
+```
+  
 ## So we have Navi... What is Echo?  
 Echo-AI is an AI assistant developed using natural language processing (NLP) techniques and the Keras library. It recognizes user input via voice or text, and generates appropriate responses using a deep learning model. The program is easily configurable and loaded with data in JSON format.
 
