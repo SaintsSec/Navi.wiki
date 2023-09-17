@@ -1,6 +1,4 @@
-# What to Expect When You're Expecting AI
-
-Welcome to our GitHub Wiki page about embarking on the exciting journey of integrating Artificial Intelligence (AI) into your projects. Whether you're a solo developer, a startup, or a big corporation, this guide will give you a heads-up on what's ahead.
+#This is not the talk...  
 
 ## Table of Contents
 
