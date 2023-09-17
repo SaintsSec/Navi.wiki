@@ -1,21 +1,38 @@
-# Welcome to the wiki.  
-## 🚀 About Navi | [![Codacy Badge](https://app.codacy.com/project/badge/Grade/63a04af9b14f41179b567637c4ab77a6)](https://app.codacy.com/gh/SSGorg/Navi/dashboard?utm_source=gh&utm_medium=referral&utm_content=&utm_campaign=Badge_grade)
+# Welcome to the Navi Wiki
 
-Navi got its start for Alex when he was a young teen. It started with a game. Megaman Battle Network 3 which is where Navi takes a lot of its inspiration from. Over the many cycles leading up to this. Navi has gone from being a simple if statement based "AI" chatbot to having some models implemented that you can find out in the wild. All the way to what we see today.  
-  
+Navi is an innovative AI chatbot project initiated by Saints Security Group LLC. Inspired by a childhood dream, it has evolved into a robust platform, integrating state-of-the-art models. This Wiki serves as a comprehensive guide to Navi, its features, usage, and contribution opportunities.
 
-## 🖐️ Get in touch
+---
 
-### You can join in on chatting with the dev team on our Discord server
+## 🌟 **Quick Highlights**
 
-<a href="https://discord.gg/ecrBC9wnma"><img src="https://discordapp.com/api/guilds/879757204620726362/widget.png?style=banner3" alt="Discord Server"></a>
+- **Version**: v0.1.2 "Rasa"
+- **Key Features**: Robust shell interface, web access, dynamic model switching, and more.
+- **Commands**: Comprehensive set including reconnaissance suite, GPT integration, and virus protection.
 
-## 🔧 Issues
+---
 
-If you face any problems while using the application, please open an [issue here](https://github.com/SSGorg/Navi/issues)  
+## 🚀 **Latest Updates**
 
-## 🤝 Contributing
+In September 2023, Navi underwent a transformative shift to [Rasa](https://rasa.com/). The move was aimed at leveraging Rasa's capabilities, ensuring Navi's perpetual availability through Rasa's local host server as a system service.
 
-Contributions, feedback, and bug reports are welcome! Feel free to check out our [issues page](https://github.com/SSGorg/Navi/issues) to find out what you could do! But before contributing, make sure to check out [CONTRIBUTING.md](./CONTRIBUTING.md).
+---
+
+## 🌐 **Community & Support**
+
+Join our vibrant [Discord Community](https://discord.gg/ecrBC9wnma) to discuss, seek help, or chat with the development team.
+
+Facing issues? Check out the [Issues section](https://github.com/SSGorg/Navi/issues) or open a new one!
+
+---
+
+## 🤝 **Contribute to Navi**
+
+We welcome contributors! Before you start, please go through the [Contribution Guidelines](./CONTRIBUTING.md).
+
+---
+
+_Navi by Saints Security Group LLC. Protecting the gates of your digital kingdom._
+
 
 
