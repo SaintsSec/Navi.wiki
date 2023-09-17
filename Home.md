@@ -18,9 +18,4 @@ If you face any problems while using the application, please open an [issue here
 
 Contributions, feedback, and bug reports are welcome! Feel free to check out our [issues page](https://github.com/SSGorg/Navi/issues) to find out what you could do! But before contributing, make sure to check out [CONTRIBUTING.md](./CONTRIBUTING.md).
 
-## 🕸 Contributors
-
-Your contributions push the boundaries of whats possible and it's greatly appreciated.
-<br>
-<a href="https://github.com/SSGOrg/Navi/graphs/contributors">
 
