@@ -1,54 +1,154 @@
-# Navi is an interface for [Echo-AI](https://github.com/FoxIDK/Echo-AI)  
-**_As such the instructions for how to train and configure the model itself are the same here as there._**  
-  
-## Quick training notes  
-When you are generating training data you will want to follow the example code below: 
-```
-{"intents": [
-    {
-        "tag": "example",
-        "patterns": [
-            "example"
-            ],
-        "responses": [
-            "example"
-        ]
-    },
-    {
-        "tag": "example2",
-        "patterns": [
-            "example2"
-            ],
-        "responses": [
-            "example2"
-        ]
-    }
-]}
+# This document provides step-by-step instructions on how to set up a Rasa chatbot for use with Navi for cybersecurity terms using multiple NLU data files.  
+
+# Pre-Game Setup  
+You will want to do all of the work here from within the `/opt/Navi/` post install directory.  
 ```  
-## Quick Rundown of golden ratios
-When generating training data you will want to follow the basic rules for accuracy (patterns:responses)  
-1:5 - Very broad  
-5:1 - Very accurate  
-5:5 - True Neutral  
-Following those general ratios will allow you to fine tune the training data to be as accurate or broad as you wish.
+cd /opt/Navi/  
+```  
 
-## Training Navi
-When training Navi using the built in training script we generally recommend no more than 500 epochs and using the Adam model.
-If you want to simplify this you can use the `csi-training.py` file which has all of these preset for you. Where as Navi's interactive `training.py` file will give you the option to read more about what all of this means as well as customize how many epochs you want to use and which model to train with. 
+# Step 1: Define Intents and Entities  
 
-**More information can be found in the links at the bottom of this page.**
+## 1.1. Create a new NLU data file (e.g., nlu_cybersecurity.yml) for cybersecurity-related intents and entities. You can use the following format for intents:
+
+### nlu_cybersecurity.yml
+```
+version: "2.0"
+
+nlu:
+- intent: malware
+  examples: |
+    - What is malware?
+    - Explain malware.
+    - Types of malware.
+
+- intent: phishing
+  examples: |
+    - What is phishing?
+    - How does phishing work?
+    - Preventing phishing attacks.
+```
+Define intents for other cybersecurity terms in a similar manner.
+
+## 1.2. Define entities in the same file if relevant to your use case.  
+
+# Step 2: Create Responses
+
+## 2.1. Create a responses file (e.g., responses.yml) to define responses for each intent. Use the following format:
+
+
+### responses.yml
+```
+version: "2.0"
+
+responses:
+  utter_malware:
+  - text: "Malware, short for malicious software, is any software specifically designed to harm or exploit computer systems. It includes viruses, worms, Trojans, and ransomware. Malware can damage, steal, or encrypt data, and it's essential to have robust cybersecurity measures to protect against it."
+
+  utter_phishing:
+  - text: "Phishing is a cyberattack method where attackers impersonate legitimate entities to deceive users into revealing sensitive information, such as login credentials or financial data. They often use fake emails or websites. To prevent phishing, be cautious about clicking links or providing personal information online."
+```
+Continue to define responses for other cybersecurity terms.
+
+# Step 3: Create Stories
+
+## 3.1. In your stories.yml file, create stories that represent the conversation flow with the chatbot. These stories define how the bot responds to user inputs:
+
+### stories.yml
+```
+version: "2.0"
+
+stories:
+- story: User asks about malware
+  steps:
+  - intent: malware
+  - action: utter_malware
+
+- story: User asks about phishing
+  steps:
+  - intent: phishing
+  - action: utter_phishing
+```
+Continue to create stories for the remaining cybersecurity terms.
+
+# Step 4: Reference Additional NLU Data in config.yml
+
+## 4.1. Open your config.yml file and specify the paths to your NLU data files under the data section:
+
+### config.yml
+```
+language: "en"
+
+pipeline:
+  - name: "WhitespaceTokenizer"
+  - name: "RegexFeaturizer"
+  - name: "CRFEntityExtractor"
+  - name: "EntitySynonymMapper"
+  - name: "CountVectorsFeaturizer"
+  - name: "EmbeddingIntentClassifier"
+
+data:
+  - data/nlu.yml  # Main NLU file
+  - data/nlu_cybersecurity.yml  # Additional NLU data file for cybersecurity terms
+  - data/nlu_additional_1.yml  # Additional NLU data file 1 (if needed)
+  - data/nlu_additional_2.yml  # Additional NLU data file 2 (if needed)
+```
+# Step 5: Define Intents, Entities, Responses, and Actions in domain.yml
+
+## 5.1. In your domain.yml file, define intents, entities, responses, and actions. Ensure they are consistent with the data defined in your NLU data files and responses.
+
+### domain.yml
+```
+intents:
+  - greet
+  - goodbye
+  - malware
+  - phishing
+
+entities:
+  - threat_type
+
+responses:
+  utter_greet:
+    - text: "Hello! How can I assist you today?"
+  utter_goodbye:
+    - text: "Goodbye! If you have more questions, feel free to ask."
+```
+# Define responses for your cybersecurity-related intents if necessary.
+```
+actions:
+  - action_custom_response
+  - action_fetch_cybersecurity_info
+```
+Continue to define any custom actions your chatbot needs.
+
+# Step 6: Train the Model
+
+## 6.1. Run the following command to train your Rasa model, including the additional NLU data files:
+
+```
+rasa train
+```  
   
-## So we have Navi... What is Echo?  
-Echo-AI is an AI assistant developed using natural language processing (NLP) techniques and the Keras library. It recognizes user input via voice or text, and generates appropriate responses using a deep learning model. The program is easily configurable and loaded with data in JSON format.
+## 6.2.It should be noted that you can name the model it outputs by doing the following:
+```
+rasa train --fixed-model-name <name_here>  
+```  
 
-In addition to recognizing and responding to user input, Echo-AI can be hard-coded to perform specific tasks such as checking for a wellness value or responding to pre-defined messages. This means that it can be used in conjunction with smart automated programming to maintain the host system on behalf of the operator.
+# Step 7: Test the Chatbot
 
-Echo-AI comes with pre-built generic responses and code to help kickstart your journey into AI. It is also pre-trained, making it easy to get started with minimal effort.
+## 7.1. After training, you can interact with your chatbot using the Rasa shell to see how it responds to user inputs:
 
-## Rapid notes:
+```
+rasa shell
+```  
+  
+# Step 8: Live loading the new model  
+One of the most nifty features of the rasa framework is the ability to have a server running in the background that is always on and always waiting for the user to interact using Navi. So how do we get that new model to run outside of using rasa shell? With `uploadModel.py`
+```
+python3 uploadModel.py  
+```
+![image](https://github.com/SSGOrg/Navi/assets/89718570/3c0ea9cb-f751-44f0-b82e-711d6d00516c)  
+Doing this will live load the new model into the server running on your localhost.  
+This process is seamless and when you run either `navishell` or `naviweb` again the new model will be present. 
 
-Installing Echo assuming you have `python3` as well as `python3-pip` already installed as a minimum as you'll need these before running sudo `python3 neuralset.py`. I [Alex] took the liberty of adding neuralset.py to the install script it should do it for you. If you run into any errors try running this and if that does not work submit an [issue here](https://github.com/SSGorg/Navi-E1/issues) 
-
-## Quick links:    
-Training | [here](https://github.com/FoxIDK/echo-ai/wiki/Training)  
-Config | [here](https://github.com/FoxIDK/echo-ai/wiki/Installation#-configuration)
+With these instructions, your team can set up a Rasa chatbot that understands and responds to cybersecurity-related queries using multiple NLU data files. Customize the content and structure as needed.   
