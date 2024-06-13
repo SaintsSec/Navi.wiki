@@ -6,15 +6,9 @@ Navi is an innovative AI chatbot project initiated by Saints Security Group LLC.
 
 ## 🌟 **Quick Highlights**
 
-- **Version**: v0.1.2 "Rasa"
-- **Key Features**: Robust shell interface, web access, dynamic model switching, and more.
-- **Commands**: Comprehensive set including reconnaissance suite, GPT integration, and virus protection.
-
 ---
 
 ## 🚀 **Latest Updates**
-
-In September 2023, Navi underwent a transformative shift to [Rasa](https://rasa.com/). The move was aimed at leveraging Rasa's capabilities, ensuring Navi's perpetual availability through Rasa's local host server as a system service.
 
 ---
 
@@ -32,7 +26,7 @@ We welcome contributors! Before you start, please go through the [Contribution G
 
 ---
 
-_Navi by Saints Security Group LLC. Protecting the gates of your digital kingdom._
+_Navi by Saints Security Group LLC. Security, enabled._
 
 
 
