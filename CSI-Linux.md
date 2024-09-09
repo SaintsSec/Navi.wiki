@@ -19,13 +19,15 @@ So lets get into it.
 ![Navi_Install_2](https://github.com/user-attachments/assets/a4160389-38d1-4e33-8b9e-67acf712437d)  
   
 5. Run the install script  
+  
 ```./install.sh```  
+> It should be noted that if this does not work you will need to `sudo chmod +x install.sh`   
   
   
 ![Navi_Install_3](https://github.com/user-attachments/assets/7724017e-594e-4277-b01f-e93a1f88eb05)  
-- Note this image is post install  
+> Note this image is post install  
   
-6. Exit the terminal, open it back up and type ```navi``` 
+6. Hangout and wait... Once its done: Exit the terminal, open it back up and type ```navi``` 
   
 ![Navi_Install_4](https://github.com/user-attachments/assets/c6c9bee7-7996-49a8-91df-4e8be3459f87)
 
