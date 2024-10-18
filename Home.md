@@ -1,20 +1,29 @@
-# Welcome to the Navi Wiki
+## Navi CLI - An Innovation in Cybersec AI
 
-Navi is an innovative AI chatbot project initiated by Saints Security Group LLC. Inspired by a childhood dream, it has evolved into a robust platform, integrating state-of-the-art models. This Wiki serves as a comprehensive guide to Navi, its features, usage, and contribution opportunities.
+### Overview
+Navi is an advanced AI platform designed for cybersecurity professionals. It is built to execute system commands, manage custom scripts, and integrate with AI models for enhanced functionality.
+  
+### Key Features
+ - Upgraded Navi Shell: Execute system commands without interrupting the conversation flow.
+ - Navi Chips Upgrade: Alias variables allow script execution directly from the chat.
+ - Chip Creators Guide: Documentation for creating custom chips.
+ - Navi Nmap Chip: Nmap script as a standalone chip.
+ - Llama3.2 Integration: Meta's Llama AI integration for backend support.
+ - Navi Mind: Planning phase for Navi's home brew AI model.
+ - Navi Public Training: Repository for transparency on data used with Navi.
+  
+### Licensing
+- Licensed under the GNU Affero General Public License v3.0.
+- Full license text is available in the [LICENSE](https://github.com/SaintsSec/Navi/blob/main/LICENSE) file.
 
-## 🌐 **Community & Support**
+### Issues and Support
+- Report issues on the [Navi Issues](https://github.com/SaintsSec/Navi/issues) page.
+- Engage with developers on the [Discord Server](https://discord.gg/7dXPrRCRMy).
 
-Join our vibrant [Discord Community](https://discord.gg/ecrBC9wnma) to discuss, seek help, or chat with the development team.
-
-Facing issues? Check out the [Issues section](https://github.com/SSGorg/Navi/issues) or open a new one!
-
----
-
-## 🤝 **Contribute to Navi**
-
-We welcome contributors! Before you start, please go through the [Contribution Guidelines](./CONTRIBUTING.md).
-
----
+### Additional Resources
+- Navi Roadmap: Follow development progress on the [Navi Roadmap](https://github.com/orgs/SaintsSec/projects/7).
+- Navi Training: Training resources available on [Navi Training](https://github.com/SaintsSec/Navi-Training).
+- Navi Mind: Learn about the AI model development on [Navi Mind](https://github.com/SaintsSec/Navi-Mind).
 
 _Navi by Saints Security Group LLC. Security, enabled._
 
